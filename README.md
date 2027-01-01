@@ -11,7 +11,7 @@ It covers financial year 2026–27 and is for Indian residents on the new tax re
 You'll need a Mac with an M1 chip or later, running macOS 11 or newer. It won't work on Intel Macs or Windows. I've only tested it on macOS 15.6.1, so tell me if yours behaves differently.
 
 1. Go to the [Releases page](https://github.com/ad90-N/advance-tax-mac/releases). Under **Assets**, download the ZIP that starts with `Advance-Tax`. Ignore the "Source code" files, they only contain this page.
-2. Unzip it and drag the app into your Applications folder.
+2. Unzip it and drag **Advance Tax** into your Applications folder.
 3. Open it. Your Mac will block it the first time, because I haven't had the app notarized by Apple. Go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. It may ask for your Mac password.
 4. Open it again and it comes up in your browser. It looks like a website, but it's running on your own Mac.
 
